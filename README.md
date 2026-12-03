@@ -11,8 +11,6 @@ One touch screen for climate control, weather, blinds, RGB lighting, scenes, an 
 ![Version](https://img.shields.io/badge/version-2.0.0-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-🇹🇷 [Türkçe açıklama: README.tr.md](README.tr.md)
-
 ![Screens](docs/overview.png)
 
 > ### 🆕 Version 2.0.0
