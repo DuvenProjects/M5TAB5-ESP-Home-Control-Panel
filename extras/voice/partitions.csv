@@ -1,0 +1,10 @@
+# Tab5 Home - partition table for the voice build (VOICE_ENABLE 1, AI_ENABLE 0)
+# Copy this file into the sketch folder (next to main.ino) as "partitions.csv".
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x580000,
+app1,     app,  ota_1,   0x590000, 0x580000,
+model,    data, spiffs,  0xb10000, 0x340000,
+spiffs,   data, spiffs,  0xe50000, 0x1a0000,
+coredump, data, coredump,0xff0000, 0x10000,
